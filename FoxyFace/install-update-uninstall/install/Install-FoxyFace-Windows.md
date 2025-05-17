@@ -7,6 +7,7 @@ To install the FoxyFace program, follow these steps in order:
 > [!important]
 > Do not forget to install the [FoxyFaceVRCFTInterface](Install-Module) module after you install the FoxyFace program.
 
+<br/>
 
 ## The program does not start
 

@@ -9,4 +9,5 @@
 Follow the order listed here and you should be able to install the module and customize it, along the way you will have pages with different solutions to your problems.
 
 1. [Install FoxyFace](Install-FoxyFace)
-2. [Install/Update/Remove the FoxyFaceVRCFTInterface module](Install-Update-Uninstall-FoxyFaceVRCFTInterface)
+2. [Install FoxyFaceVRCFTInterface module](Install-Module)
+3. [Check Connection](Check-Connection)

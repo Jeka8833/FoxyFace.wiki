@@ -1,0 +1,1 @@
+The author of this article doesn't have macOS, but presumably the installation should be similar to that for [Linux](Install-FoxyFace-Linux).
