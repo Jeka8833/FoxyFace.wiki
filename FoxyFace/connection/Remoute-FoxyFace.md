@@ -5,6 +5,6 @@ To install FoxyFace on another computer and send information to VRCFT (the prima
 1. **Turn off all [VPNs](https://en.wikipedia.org/wiki/Virtual_private_network)** on the computer running VRCFT and on the computer running FoxyFace, if you know what a VPN is! Once you are able to establish a connection between VRCFT and FoxyFace you can try to enable VPN if you need it.
 2. You will need to disable the Windows Firewall (Make Network Private) for the two computers. Here are the instructions for [Windows 10](https://www.lifewire.com/change-networks-to-private-on-windows-10-5185933) or [Windows 11](https://winaero.com/how-to-make-network-private-or-public-in-windows-11/).
 3. \[Optional\] In some cases, you may need to restart your computer to apply the firewall settings.
-4. Run the FoxyFace program on a computer with a webcam.
+4. [Install](Install-FoxyFace) and run the FoxyFace program on a computer with a webcam.
 5. Run the VRCFT program on a computer that does not have a webcam.
 6. [Check the connection between FoxyFace and VRCFT](Check-Connection)

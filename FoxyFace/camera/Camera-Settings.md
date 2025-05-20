@@ -27,12 +27,14 @@ This is the camera number in the system, the first camera always starts at 0, an
 
 ## Width and Height
 
-This is the output size of the image from the camera. Try to observe the aspect ratio of the camera image. Incorrect aspect ratio will result in your face not being recognized or being recognized with large distortions of the mask.
+> [!NOTE]
+> How to properly configure this parameter can be found below.
+
+This is the output size of the image from the camera. 
 
 ## Vertical Flip, Horizontal Flip and Rotate 90 Degree
 
 These options rotate and mirror your image. Needed when face tracking is mirrored or rotated. 
-
 <br/>
 
 # Improving the quality of facial tracking 
@@ -44,7 +46,6 @@ These options rotate and mirror your image. Needed when face tracking is mirrore
 2. Try to find a place for the camera to always see your whole face.
 >	Ideally, the camera should be in the center of the cursor from VRChat, but this is difficult to implement in most cases. But this **does not** mean that you need to block the visibility of the monitor with your camera! If the camera can't be moved, don't move it (you probably won't lose face tracking quality).
 3. If you are far away from the camera and your face takes up less than 256 pixels, think about increasing the values for Width and Height.
-
 <br/>
 
 ## Setting Width and Height
@@ -52,15 +53,11 @@ These options rotate and mirror your image. Needed when face tracking is mirrore
 > [!tip]
 > If you see a 640x480 value on a site or a preview, it means that Width is set to 640 and Height is set to 480.
 
-You need to find a balance between camera FPS, MediaPipe FPS, and image size from the camera.
+You need to find a balance between camera FPS, MediaPipe FPS, the size of the camera image, and the correctness of the MediaPipe mask overlay. This is quite a challenge, the author of the article prefers the correctness of the mask over performance.
 
 If you don't know what resolution your camera is capable of, try to find out with the help of [this](https://webcamtests.com/resolution) site.
-But not always the maximum resolution of the camera is good, some cameras reduce FPS when you increase the resolution, and also it will dramatically increase the load on your computer, as neural networks will have to process more pixels.
 
-> [!tip]
-> I read the paragraph and didn't understand how to do it, then **you'd better skip this paragraph** or find the best value of width and height by experimentation.
-
-<br/>
+The width and height of the image have a very big impact on the quality of the tracking. And it is not possible to say that the higher the image resolution the better, there are cases that the mask is more accurate at a lower image resolution, but also vice versa. The reason for this is a non-ideal face finding neural network.<br/>
 
 ### Incorrect image aspect ratio (Width and Height) is harmful
 

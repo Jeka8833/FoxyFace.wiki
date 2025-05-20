@@ -30,6 +30,10 @@ python Main.py
 
 <br/>
 
+## An error occurred during installation
+
+This is most likely to happen because your system does not have the necessary libraries. See what is missing in your system and install it.
+
 ## The program does not start
 
 The program should have created a file "latest.log", this file will be needed when you want to report a bug on GitHub Issues or Discord \#Jeka8833. 
