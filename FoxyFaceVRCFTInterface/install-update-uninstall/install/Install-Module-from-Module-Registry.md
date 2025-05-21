@@ -6,6 +6,7 @@
 5. [Check to see if the module has been installed.](Ensure-that-the-installation-is-correct)
 
 <br />
+
 ## Are you having trouble installing the module?
 
 See [Install module from .zip](Install-.zip-archive)

@@ -12,6 +12,7 @@
 - [FoxyFaceVRCFTInterface](FoxyFaceVRCFTInterface)
 	- [Install/Update/Remove the module](Install-Update-Uninstall-FoxyFaceVRCFTInterface)
 		- [Install Module](Install-Module)
+			- [Install module from VRCFT Module Registry](Install-Module-from-Module-Registry)
 			- [Install module from .zip](Install-.zip-archive)
 			- [Install Module to AppData](Install-Module-to-AppData)
 		- [Update Module](Update-Module)
