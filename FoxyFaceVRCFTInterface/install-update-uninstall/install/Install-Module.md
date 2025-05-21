@@ -1,8 +1,13 @@
-The module is not in the VRCFT module registry. But the installation won't get much more complicated.
+First, try installing the module using the VRCFT Module Registry.
 
-First try installing the module using a .zip archive.
+## Install module from VRCFT Module Registry
+- [Install module from Module Registry](Install-Module-from-Module-Registry)
+
+<br />
 
 ## Install module from .zip
+
+If you failed to install the module using VRCFT Module Registry or you have your own reasons then follow this instruction:
 - [Install module from .zip](Install-.zip-archive)
 
 <br />
