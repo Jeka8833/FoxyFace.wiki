@@ -19,6 +19,7 @@
 		- [Uninstall Module](Uninstall-Module)
 			- [Uninstall standard way](Uninstall-Standard-Way)
 			- [Reset VRCFT](Reset-VRCFT)
+	- [Check connection between FoxyFace and FoxyFaceVRCFTInterface](Check-Connection)
 	- [Configuring the module](Configuring-the-module)
 		- [Find the config folder and edit it](Edit-Config)
 		- [Description of the configuration parameters](Description-of-the-configuration-parameters)
