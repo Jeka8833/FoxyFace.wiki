@@ -6,7 +6,7 @@
 
 ## Pages
 
-Follow the order listed here and you should be able to install the module and customize it, along the way you will have pages with different solutions to your problems.
+Follow the order given here and you should be able to install the module and the application.
 
 > [!tip]
 > If you don't have a webcam connected to your computer, the author of the article suggests to first [set up another device as a webcam](Using-another-device-as-a-camera) and then install FoxyFace.
@@ -15,5 +15,5 @@ Follow the order listed here and you should be able to install the module and cu
 2. [Install FoxyFaceVRCFTInterface module](Install-Module)
 3. [Check Connection](Check-Connection)
 4. [Camera Setup](Camera-Settings)
-5. Update Babble Model
+5. [Update Babble Model](Update-Babble-Model)
 6. Do Auto Calibration

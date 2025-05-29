@@ -1,6 +1,6 @@
 # Introduction
 
-## How do I open the camera settings?
+## How do I open the Camera Settings?
 
 1. Start the FoxyFace program if it is not running.
 2. Click on the "Settings" button as shown in the figure:<br />[[/images/FoxyFace/camera/settings/OpenCameraSettings.png]]<br /><br />
@@ -14,12 +14,18 @@ This will help you see right away if you have misconfigured something.
 2. Click on the "Preview" button as shown in the figure:<br />[[/images/FoxyFace/camera/settings/OpenCameraPreview.png]]<br /><br />
 3. You will see the Camera Preview window open.
 
+## What is FPS in the Camera category?
+
+This value indicates the number of frames (images) per second your camera captures. Some cameras lower the FPS when you increase the image resolution. 
+
+More information can be found [here](https://en.wikipedia.org/wiki/Frame_rate).
+
 <br/>
 
-# Camera settings and description of the parameters
+# Camera settings and description of the options
 
 > [!important]
-> Don't forget to click on the “Apply and Save” button after you have changed the settings!
+> Don't forget to click the "Apply and Save" button after changing the settings!
 
 ## Camera ID
 
