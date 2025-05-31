@@ -4,7 +4,7 @@
 > [!important]
 > If you have other files stored together with FoxyFace program files that are not related to FoxyFace, do not delete them even if the instructions tell you to delete all files. You will have to deviate from the manual and adjust your actions yourself.
 
-1. Open the folder where you installed FoxyFace.
-2. Delete all files except “config.json”.
-3. [Perform the installation of FoxyFace](Install-FoxyFace) in the folder where “config.json” remains. The result should be like this:
+1. Open the folder where you installed FoxyFace.<br />[[/images/FoxyFace/install-update-uninstall/AllFoxyFaceFiles.png]]<br /><br />
+2. Delete all files except “config.json”.<br />[[/images/FoxyFace/install-update-uninstall/update/UpdateConfigOnlyFile.png]]<br /><br />
+3. [Perform the installation of FoxyFace](Install-FoxyFace) in the folder where “config.json” remains. The result should be like this:<br />[[/images/FoxyFace/install-update-uninstall/update/UpdateResult.png]]<br /><br />
 4. Done, your settings have been successfully migrated and you have updated the program.
