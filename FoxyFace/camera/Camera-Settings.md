@@ -29,7 +29,7 @@ More information can be found [here](https://en.wikipedia.org/wiki/Frame_rate).
 
 ## Camera ID
 
-This is the camera number in the system, the first camera always starts at 0, and then in ascending order. If you see "No Image" in the Camera Preview window, it means that the camera is either not enabled or you have selected the wrong Camera ID. If you have many cameras, try adding 1 to each Camera ID and pressing the “Apply and Save” button to find the right camera.
+Your cameras are numbered starting from 0. If you see 'No Image' in the Camera Preview, it means the camera is either off or you've chosen the wrong **Camera ID**. If you have several cameras, simply **increase the Camera ID by one** and click "Apply and Save" each time until your camera's image appears.
 
 ## Width and Height
 

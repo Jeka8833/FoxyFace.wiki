@@ -36,12 +36,18 @@ This tab contains settings for the tongue, cheeks, nose and mouth.
 
 [[/images/FoxyFace/calibration/manual/ManualCalibrationEntryExaple.png]]<br /><br />
 Here is an example of a description of one of the parameters (The numbering in the list below matches the numbering in the photo above):
-1. Parameter Name & Value
+1. Parameter Name & Value:
+> Shows the name of the parameter and its current value. Most of the descriptions of parameter names can be found [here](https://arkit-face-blendshapes.com/).
 2. Parameter Source
+> There are several sources:
+> - Disabled - Indicates that the parameter is disabled and will not be passed to VRChat.
+> - MediaPipe - Indicates that the parameter value will be taken from the output of the MediaPipe neural networks.
+> - Babble - Indicates that the parameter value will be taken from the output of the Babble neural network.
 3. Max Negative
 4. Neutral
 5. Max Positive
 6. Output Value (number form) & Warning message
+> 
 7. Output Value (percentage bar form)
 
 
