@@ -31,3 +31,6 @@
 	- [Configuring the module](Configuring-the-module)
 		- [Find the config folder and edit it](Edit-Config)
 		- [Description of the configuration parameters](Description-of-the-configuration-parameters)
+- [Tracking Head Rotation](Head-Rotation)
+	- [DeskyMode](Install-DeskyMode)
+	- [Selfie Expression](Setup-Selfie-Expression)

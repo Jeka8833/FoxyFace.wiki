@@ -14,13 +14,11 @@
 This tab contains the head position and rotation settings. 
 
 > [!warning]
-> Almost no avatar currently supports these parameters, so you will have to modify your avatar or use [Selfie Expression](https://wiki.vrchat.com/wiki/Selfie_Expression).
-> - Avatar modification path - to make the avatar move you need to set [DeskyMode](https://github.com/kusomaigo/DeskyMode/tree/main) in the avatar and compile VRCFT from the [master branch](https://github.com/benaclejames/VRCFaceTracking). This is all very complicated for beginners.
-> - Selfie Expression path - you need a paid [VRC+](https://wiki.vrchat.com/wiki/VRC%2B) to activate Selfie Expresion. And then connect VRChat and FoxyFace to the webcam from OBS (To avoid the limit of connected applications to one camera and to split the video stream). The author has not tested this method as he does not have a VRC+.
+> Almost no avatar currently supports these parameters, so you will have to make your own avatar or use [Selfie Expression](https://wiki.vrchat.com/wiki/Selfie_Expression), see instructions [here](Head-Rotation).
 
 ### Center Head Rotation -> Reset Button
 
-Resets the head rotation calibration you may have performed with Auto Calibration.
+Resets the head rotation calibration you may have performed with [Auto Calibration](Auto-Calibration).
 
 ## Head Upper
 
@@ -37,20 +35,25 @@ This tab contains settings for the tongue, cheeks, nose and mouth.
 [[/images/FoxyFace/calibration/manual/ManualCalibrationEntryExaple.png]]<br /><br />
 Here is an example of a description of one of the parameters (The numbering in the list below matches the numbering in the photo above):
 1. Parameter Name & Value:
-> Shows the name of the parameter and its current value. Most of the descriptions of parameter names can be found [here](https://arkit-face-blendshapes.com/).
+> Shows the name of the parameter and its current value. Most of the descriptions of parameter names can be found [here](https://arkit-face-blendshapes.com/). The parameter value may not be displayed if no face is detected.
 2. Parameter Source
 > There are several sources:
 > - Disabled - Indicates that the parameter is disabled and will not be passed to VRChat.
 > - MediaPipe - Indicates that the parameter value will be taken from the output of the MediaPipe neural networks.
-> - Babble - Indicates that the parameter value will be taken from the output of the Babble neural network.
+> - Babble - Indicates that the parameter value will be taken from the output of the Project Babble neural network.
 3. Max Negative
+> This is the lower limit for the value of the input parameter at which the output parameter will be equal to `-1`. The value will be used in the [linear interpolation formula](https://en.wikipedia.org/wiki/Linear_interpolation).
 4. Neutral
+>This is the value of the input parameter at which the output parameter will be equal to 0. The value will be used in the [linear interpolation formula](https://en.wikipedia.org/wiki/Linear_interpolation).
 5. Max Positive
+>This is the upper limit for the value of the input parameter at which the output parameter will be equal to `1`.The value will be used in the [linear interpolation formula](https://en.wikipedia.org/wiki/Linear_interpolation).
 6. Output Value (number form) & Warning message
-> 
+> "Output:" field:
+> - This displays the final numerical **output value** that will be sent to VRChat for this parameter. If no face is detected, the neural network is turned off, or the parameter conflicts with another parameter, the output value will be "Nothing".
+> "Warning:" field:
+> - "Collision with \<name\>" - This means that you need to decide which parameter is better to turn off, this one or the parameter that collided with it.
+> - "Negative > Neutral" - To clear this warning, you need to increase "Neutral" or decrease "Max Negative"
+> - "Positive < Neutral" - To clear this warning, you need to decrease "Neutral" or increase "Max Positive"
 7. Output Value (percentage bar form)
+>Here you'll see the output value sent to VRChat, displayed as a percentage bar. This rapid update provides immediate feedback, allowing you to observe even the most subtle parameter fluctuations. This visualization will be helpful for fine-tuning parameter smoothing filters, such as [Mincutoff / Beta](Babble-Settings#mincutoff--beta) for Project Babble's neural network.
 
-
-
-> [!NOTE]
-> A lot of information is missing, will be added later.

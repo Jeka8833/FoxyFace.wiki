@@ -17,3 +17,7 @@ Follow the order given here and you should be able to install the module and the
 4. [Camera Setup](Camera-Settings)
 5. [Update Babble Model](Update-Babble-Model)
 6. [Do Auto Calibration](Auto-Calibration)
+
+## Tracking head rotation
+
+Instructions can be found [here](Head-Rotation).
