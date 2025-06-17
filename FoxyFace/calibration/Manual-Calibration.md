@@ -50,6 +50,7 @@ Here is an example of a description of one of the parameters (The numbering in t
 6. Output Value (number form) & Warning message
 > "Output:" field:
 > - This displays the final numerical **output value** that will be sent to VRChat for this parameter. If no face is detected, the neural network is turned off, or the parameter conflicts with another parameter, the output value will be "Nothing".
+> 
 > "Warning:" field:
 > - "Collision with \<name\>" - This means that you need to decide which parameter is better to turn off, this one or the parameter that collided with it.
 > - "Negative > Neutral" - To clear this warning, you need to increase "Neutral" or decrease "Max Negative"
