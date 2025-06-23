@@ -36,16 +36,16 @@ This tab contains settings for the tongue, cheeks, nose and mouth.
 Here is an example of a description of one of the parameters (The numbering in the list below matches the numbering in the photo above):
 1. Parameter Name & Value:
 > Shows the name of the parameter and its current value. Most of the descriptions of parameter names can be found [here](https://arkit-face-blendshapes.com/). The parameter value may not be displayed if no face is detected.
-2. Parameter Source
+2. Parameter Source:
 > There are several sources:
 > - Disabled - Indicates that the parameter is disabled and will not be passed to VRChat.
 > - MediaPipe - Indicates that the parameter value will be taken from the output of the MediaPipe neural networks.
 > - Babble - Indicates that the parameter value will be taken from the output of the Project Babble neural network.
-3. Max Negative
+3. Max Negative:
 > This is the lower limit for the value of the input parameter at which the output parameter will be equal to `-1`. The value will be used in the [linear interpolation formula](https://en.wikipedia.org/wiki/Linear_interpolation).
-4. Neutral
+4. Neutral:
 >This is the value of the input parameter at which the output parameter will be equal to 0. The value will be used in the [linear interpolation formula](https://en.wikipedia.org/wiki/Linear_interpolation).
-5. Max Positive
+5. Max Positive:
 >This is the upper limit for the value of the input parameter at which the output parameter will be equal to `1`.The value will be used in the [linear interpolation formula](https://en.wikipedia.org/wiki/Linear_interpolation).
 6. Output Value (number form) & Warning message
 > "Output:" field:
@@ -53,8 +53,8 @@ Here is an example of a description of one of the parameters (The numbering in t
 > 
 > "Warning:" field:
 > - "Collision with \<name\>" - This means that you need to decide which parameter is better to turn off, this one or the parameter that collided with it.
-> - "Negative > Neutral" - To clear this warning, you need to increase "Neutral" or decrease "Max Negative"
-> - "Positive < Neutral" - To clear this warning, you need to decrease "Neutral" or increase "Max Positive"
-7. Output Value (percentage bar form)
+> - "Negative > Neutral" - To clear this warning, you need to increase "Neutral" until it exceeds "Negative", or decrease "Max Negative" until it is less than "Neutral".
+> - "Positive < Neutral" - To clear this warning, you need to decrease "Neutral" until it is less than "Positive", or increase "Max Positive" until it exceeds "Neutral".
+7. Output Value (percentage bar form):
 >Here you'll see the output value sent to VRChat, displayed as a percentage bar. This rapid update provides immediate feedback, allowing you to observe even the most subtle parameter fluctuations. This visualization will be helpful for fine-tuning parameter smoothing filters, such as [Mincutoff / Beta](Babble-Settings#mincutoff--beta) for Project Babble's neural network.
 
