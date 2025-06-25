@@ -10,3 +10,4 @@ The neural network needs an update to improve tongue and cheek tracking. To do t
 2. Start the FoxyFace application.<br />[[/images/FoxyFace/install-update-uninstall/install/FoxyFaceMainScreen.png]]<br /><br />
 3. Click on the ["Settings" button in the Babble category](Babble-Settings#how-do-i-open-the-babble-settings).<br />[[/images/FoxyFace/babble/settings/OpenBabbleSettings.png]]<br /><br />
 4. In the "Custom Babble Model Path:" section, select (Click the "..." button) the downloaded file from step 1.<br />[[/images/FoxyFace/babble/update/ChooseBabbleFile.png]]<br /><br />
+5. Click on the "Apply and Save" button.<br />[[/images/FoxyFace/babble/update/BabbleSaveSettings.png]]<br /><br />
