@@ -28,10 +28,10 @@ Now you need to find out what video card you have:
   
   Here is an example for CUDA version 12.6 and newer:  
   ```bash  
-  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126  
+  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
   ```
   ```bash  
-  pip install onnxruntime-gpu  
+  pip install onnxruntime-gpu
   ```
   </details>  
   
@@ -40,7 +40,7 @@ Now you need to find out what video card you have:
   
   You need to find out the version of your ROCm and then change the numbers in the link; a list of available versions can be found [here](https://repo.radeon.com/rocm/manylinux/). Here's the command for ROCm version 6.4.3:  
   ```bash  
-  pip install onnxruntime-rocm -f https://repo.radeon.com/rocm/manylinux/rocm-rel-6.4.3/  
+  pip install onnxruntime-rocm -f https://repo.radeon.com/rocm/manylinux/rocm-rel-6.4.3/
   ```
   </details>  
   
@@ -49,7 +49,7 @@ Now you need to find out what video card you have:
   
   In this case, you don't have many options; all calculations will be performed on the CPU. Here is the command that you need to execute:  
   ```bash  
-  pip install onnxruntime  
+  pip install onnxruntime
   ```
   </details>
 
