@@ -1,3 +1,10 @@
+> [!WARNING]
+> **This page is out of date and will no longer be updated.**
+> You can find the latest information on the website: [Selfie Expresion Documentation](https://foxyface.jeka8833.pp.ua/docs/FoxyFace/ui/vrcft/headrotation/Setup-Selfie-Expression)
+
+<details>
+<summary>Click to view outdated content</summary>
+
 > [!NOTE]
 > The main problem is that one camera can be used by only one application (the camera in most cases cannot split the video stream between two applications). These instructions will help you split a video stream into two applications.
 
@@ -34,3 +41,4 @@
 11. Hardest part. Select OBS Virtual Camera in FoxyFace.
 > To do this, check if the image from OBS matches the [Camera Preview](Camera-Settings#open-camera-preview-when-you-set-up-the-camera) in FoxyFace; if not, increase the [Camera ID](Camera-Settings#camera-id) by one and click the "Apply and Save" button. Repeat this procedure until the image from OBS matches the Camera Preview in FoxyFace. The camera count in Camera ID starts from 0.<br />[[/images/FoxyFace/vrcft/FoxyFaceCameraID.png]]<br /><br />
 12. Next, customize the parameters you want to track by disabling the unnecessary ones in the avatar, FoxyFace, or Selfie Expression settings.
+</details>
