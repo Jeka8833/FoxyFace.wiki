@@ -1,3 +1,10 @@
+> [!WARNING]
+> **This page is out of date and will no longer be updated.**
+> You can find the latest information on the website: [Install DeskyMode Documentation](https://foxyface.jeka8833.pp.ua/docs/FoxyFace/ui/vrcft/headrotation/Install-DeskyMode)
+
+<details>
+<summary>Click to view outdated content</summary>
+
 > [!important]
 > This instruction requires you to be skilled in adding modules to avatars. Though installing the module is not that difficult, but it can be difficult to find a free avatar asset with face tracking.
 
@@ -21,3 +28,4 @@ To track head rotation, follow these steps:
 
 Avatars with VRCFT and DeskyMode modules installed:
 1. [Amriot by Omatsu](https://vrchat.com/home/avatar/avtr_7b217580-e724-452f-8dca-7778738450cc)
+</details>
