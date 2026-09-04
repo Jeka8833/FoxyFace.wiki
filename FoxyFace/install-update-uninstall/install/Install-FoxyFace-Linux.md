@@ -1,3 +1,10 @@
+> [!WARNING]
+> **This page is out of date and will no longer be updated.**
+> You can find the latest information on the website: [Install FoxyFace Linux](https://foxyface.jeka8833.pp.ua/docs/FoxyFace/install-update-uninstall/install/Install-FoxyFace-Linux/)
+
+<details>
+<summary>Click to view outdated content</summary>
+
 Compiling on Linux is not a thankless task, so you'll have to work in the terminal. The whole idea is to install libraries and run a Python application, if you know simple methods on how to do that, I won't restrict you.
 
 To install the FoxyFace program, follow these steps in order:
@@ -81,3 +88,4 @@ It's possible that FoxyFace doesn't install on Arch Linux, the reason is current
 ## The program does not start
 
 The program should have created a file "latest.log", this file will be needed when you want to report a bug on GitHub Issues or Discord \#Jeka8833. 
+</details>
