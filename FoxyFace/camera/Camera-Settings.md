@@ -27,9 +27,19 @@ More information can be found [here](https://en.wikipedia.org/wiki/Frame_rate).
 > [!important]
 > Don't forget to click the "Apply and Save" button after changing the settings!
 
-## Camera ID
+## Camera Selection
 
-Your cameras are numbered starting from 0. If you see 'No Image' in the Camera Preview, it means the camera is either off or you've chosen the wrong **Camera ID**. If you have several cameras, simply **increase the Camera ID by one** and click "Apply and Save" each time until your camera's image appears.
+> [!NOTE]
+> Please do **NOT** check the box next to “Manual Camera Selection”; this option is intended for advanced users who need
+> other input formats such as: MP4, AVI, MKV, MOV, FLV, WMV, WebM, RTSP, HTTP, HTTPS, HLS, RTMP, RTMPS, UDP, RTP, SRT and
+> more.
+
+To select a camera, click on the area highlighted in red in the
+photo:<br />[[/images/FoxyFace/camera/settings/CameraSelection.png]]<br /><br />
+
+In the list that opens, find the camera you want. And don't forget to click the “Apply and Save” button.
+
+<br />
 
 ## Width and Height
 
