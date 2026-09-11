@@ -35,7 +35,7 @@ More information can be found [here](https://en.wikipedia.org/wiki/Frame_rate).
 > more.
 
 To select a camera, click on the area highlighted in red in the
-photo:<br />[[/images/FoxyFace/camera/settings/CameraSelection.png]]<br /><br />
+picture:<br />[[/images/FoxyFace/camera/settings/CameraSelection.png]]<br /><br />
 
 In the list that opens, find the camera you want. And don't forget to click the “Apply and Save” button.
 
