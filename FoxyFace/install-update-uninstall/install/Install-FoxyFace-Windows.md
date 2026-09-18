@@ -8,7 +8,7 @@ To install the FoxyFace program, follow these steps in order:
 
 > [!important]
 > If the installation was successful, don't forget to follow these steps:  
-> 1. Install VRCFaceTracking from [Steam Store](https://store.steampowered.com/app/3329480/VRCFaceTracking/) or a [compiled version](https://download.foxyface.jeka8833.pp.ua/VRCFaceTracking.zip) from the FoxyFace developer.  
+> 1. Install VRCFaceTracking from [Steam Store](https://store.steampowered.com/app/3329480/VRCFaceTracking/).  
 > 2. Install the Interface Module: Follow the guide for the [FoxyFaceVRCFTInterface](Install-Module).
 
 <br/>
